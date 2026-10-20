@@ -1,0 +1,37 @@
+# Dataset files — keep locally, not in Git
+dataset/
+
+# Temporary files
+.tmp/
+*.tmp
+
+# Generated outputs
+output/*
+!output/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Model files and large intermediate data
+*.pkl
+*.joblib
+*.parquet
+*.duckdb
+*.model
+
+# OS files
+.DS_Store
+Thumbs.db
